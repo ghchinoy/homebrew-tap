@@ -5,21 +5,21 @@
 class Binder < Formula
   desc "Convert a plain-markdown corpus into a conformant OKF bundle"
   homepage "https://github.com/ghchinoy/binder"
-  version "0.9.1"
+  version "0.10.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ghchinoy/binder/releases/download/v0.9.1/binder_0.9.1_darwin_amd64.tar.gz"
-      sha256 "0019c2767204b47874bb32a96bfb3b82dbefcec77c05b5ca08e8c24d44e3118b"
+      url "https://github.com/ghchinoy/binder/releases/download/v0.10.0/binder_0.10.0_darwin_amd64.tar.gz"
+      sha256 "50da1ef94d48f3418be4404fdc877e08f97fdc95d520c38c1cab25c3de3e927c"
 
       define_method(:install) do
         bin.install "binder"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ghchinoy/binder/releases/download/v0.9.1/binder_0.9.1_darwin_arm64.tar.gz"
-      sha256 "2f8274c44b0c55dbb350b7c56de8e07441afd60dc5ffaebedf8b1fec07f20156"
+      url "https://github.com/ghchinoy/binder/releases/download/v0.10.0/binder_0.10.0_darwin_arm64.tar.gz"
+      sha256 "d4fdb694aee2a9a213cb078daae3dfa3b1e17b5ff9d8556de7d98453a6bcbc56"
 
       define_method(:install) do
         bin.install "binder"
@@ -29,15 +29,15 @@ class Binder < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ghchinoy/binder/releases/download/v0.9.1/binder_0.9.1_linux_amd64.tar.gz"
-      sha256 "527bea81a760d8f90cd8f4fe4e254b8585c4dd08d97218c27693257cb69fedd6"
+      url "https://github.com/ghchinoy/binder/releases/download/v0.10.0/binder_0.10.0_linux_amd64.tar.gz"
+      sha256 "8db7ece3a4162b96d7f559531f1844ab63ff31566523609855d48b3cb79c438d"
       define_method(:install) do
         bin.install "binder"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ghchinoy/binder/releases/download/v0.9.1/binder_0.9.1_linux_arm64.tar.gz"
-      sha256 "3ed72cd2736a78ec4c7947872099fec7cdf542aa2ff9beb81b22ab34a90e4b0d"
+      url "https://github.com/ghchinoy/binder/releases/download/v0.10.0/binder_0.10.0_linux_arm64.tar.gz"
+      sha256 "22eb305ab6b21af20392cd49ad4c5c435a70fe3f6b6cc85346535d2f7d325b70"
       define_method(:install) do
         bin.install "binder"
       end
