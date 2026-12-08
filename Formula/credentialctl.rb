@@ -5,13 +5,13 @@
 class Credentialctl < Formula
   desc "C2PA Content Credentials validation and inspection tool with interactive TUI"
   homepage "https://github.com/ghchinoy/credentialctl"
-  version "0.2.0"
+  version "0.3.0"
   license "Apache-2.0"
   depends_on :macos
 
   if Hardware::CPU.arm?
-    url "https://github.com/ghchinoy/credentialctl/releases/download/v0.2.0/credentialctl_0.2.0_darwin_arm64.tar.gz"
-    sha256 "91f6e22c04a39e404affd2349d1104ec0df71dc69003a777bf741c26f88f2316"
+    url "https://github.com/ghchinoy/credentialctl/releases/download/v0.3.0/credentialctl_0.3.0_darwin_arm64.tar.gz"
+    sha256 "673b765d9eebe630e0543bac382c923de69784fb291f46d207c13dd95d1741af"
 
     define_method(:install) do
       bin.install "credentialctl"
