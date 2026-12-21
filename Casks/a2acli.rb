@@ -4,21 +4,21 @@ cask "a2acli" do
 
   on_macos do
     on_arm do
-      sha256 "9e9143104d7f2441003d298e4d9ddc5a658769cae582f4b4c9e5c5865a644ebe"
+      sha256 "eca25ddea9dcd5715579dbda1763d210a9a6d01ca5eb825226e05bdfb419119e"
       url "https://github.com/ghchinoy/a2acli/releases/download/v#{version}/a2acli_Darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "c6bd32eefb002ba90a351bd19b8e569fa96f00acb0123e8176aa7b98653f2cb0"
+      sha256 "134162b1c2d3b94e571054926ca206bad70cd6e6c2dc967773c15d8fd0cf4851"
       url "https://github.com/ghchinoy/a2acli/releases/download/v#{version}/a2acli_Darwin_x86_64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "4040acdcf860e603508f4a6e641519ea1466c99a9622ec0965680a9222dc965b"
+      sha256 "e6e87b8e62cfaccbeae1480ee8f6b7b92f285741160eb0f9ad2d5db5dffb758f"
       url "https://github.com/ghchinoy/a2acli/releases/download/v#{version}/a2acli_Linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "46a23f6a1f749bf4e26a7da1e18a7f1c53768ef1d1bba975ba59123c85d93374"
+      sha256 "d7734123d4af385479b52154f719ebad9ab1d4b1708117c7868c74f6f7a8ab3e"
       url "https://github.com/ghchinoy/a2acli/releases/download/v#{version}/a2acli_Linux_x86_64.tar.gz"
     end
   end
