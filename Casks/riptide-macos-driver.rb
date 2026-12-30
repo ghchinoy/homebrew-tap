@@ -14,7 +14,7 @@ cask "riptide-macos-driver" do
   binary "#{appdir}/RiptideMacOSDriver.app/Contents/MacOS/riptide-macos-driver"
 
   postflight_steps do
-    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "#{appdir}/RiptideMacOSDriver.app"]
+    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/RiptideMacOSDriver.app"]
   end
 
   caveats <<~EOS
