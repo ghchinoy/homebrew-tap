@@ -8,14 +8,13 @@ cask "riptide-macos-driver" do
   desc "Native Swift 6 macOS MCP desktop driver for Riptide (ScreenCaptureKit + AXUIElement + CGEvent)"
   homepage "https://github.com/ghchinoy/riptide-macos-driver"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "RiptideMacOSDriver.app"
   binary "#{appdir}/RiptideMacOSDriver.app/Contents/MacOS/riptide-macos-driver"
 
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/RiptideMacOSDriver.app"]
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "#{appdir}/RiptideMacOSDriver.app"]
   end
 
   caveats <<~EOS
