@@ -1,7 +1,7 @@
 # Published by riptide-macos-driver release.
 cask "riptide-macos-driver" do
-  version "0.2.0"
-  sha256 "99426207e168840a3f4b50fdfd04dc30aa2e1c07c5e7e6efa48a2f368ac75603"
+  version "0.2.1"
+  sha256 "0f36fc2e7f0fff0ee030afc0c1563ff00645796ce9c1068da738c7d37e2193f0"
 
   url "https://github.com/ghchinoy/riptide-macos-driver/releases/download/v#{version}/riptide-macos-driver_#{version}_darwin_universal.tar.gz"
   name "Riptide macOS Driver"
